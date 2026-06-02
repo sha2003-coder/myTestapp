@@ -1,0 +1,6 @@
+{
+  "name": "Personal Vault and Notes",
+  "description": "A secure, cloud-synchronized dashboard utilizing Firebase Authentication and Firestore to manage file folders, notebooks, and team member logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
